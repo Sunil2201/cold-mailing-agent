@@ -1,0 +1,9 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+python-dotenv==1.0.0
+httpx==0.24.1
+aiosmtplib==5.0.0
+email-validator==2.1.1
+python-multipart==0.0.6
+pydantic==1.10.12
+ratelimit==2.2.1
